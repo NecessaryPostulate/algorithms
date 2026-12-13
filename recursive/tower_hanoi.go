@@ -5,6 +5,7 @@ import (
 	"fmt"
 	"slices"
 	"strings"
+	"time"
 )
 
 type Peg uint8
@@ -102,7 +103,7 @@ func newState(n uint8, from Peg) [PEGS][]Disc {
 }
 
 func drawTowers(state [PEGS][]Disc, redraw bool) {
-	// time.Sleep(time.Millisecond * 333)
+	time.Sleep(time.Millisecond * 333)
 	const pegGap = "   "
 	height := len(state[0])
 	pegWidth := 2*height + 1

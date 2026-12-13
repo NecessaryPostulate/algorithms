@@ -6,7 +6,7 @@ import (
 )
 
 func main() {
-	var err = recursive.Hanoi(64, recursive.MiddlePeg, recursive.LeftPeg)
+	var err = recursive.Hanoi(4, recursive.MiddlePeg, recursive.LeftPeg)
 
 	if err != nil {
 		fmt.Println(err.Error())
